@@ -11,47 +11,48 @@ Requerimientos solicitados por Catalina Angel de Creahana
 
 ### Requisitos Técnicos
 
-● React Native con TypeScript
-● GraphQL para consumo de API
-● Sistema de navegación entre pantallas
-● Implementación de un componente de reproducción de video HLS
-● UI Components Framework (nativewind, tamagui, react native paper, etc.)
+- React Native con TypeScript
+- GraphQL para consumo de API
+- Sistema de navegación entre pantallas
+- Implementación de un componente de reproducción de video HLS
+- UI Components Framework (nativewind, tamagui, react native paper, etc.)
 
 ### API a utilizar
 
-● Para información de países: [countries.trevorblades.com](https://countries.trevorblades.com) (GraphQL)
-● Para el componente de reproduction de video con HLS, puedes revisar los endpoints usados en las demos la libreria hls.js: [github.com/video-dev/hls.js/tree/master/demo](https://github.com/video-dev/hls.js/tree/master/demo)
+- Para información de países: [countries.trevorblades.com](https://countries.trevorblades.com) (GraphQL)
+- Para el componente de reproduction de video con HLS, puedes revisar los endpoints usados en las demos la libreria hls.js: [github.com/video-dev/hls.js/tree/master/demo](https://github.com/video-dev/hls.js/tree/master/demo)
 
 ## Funcionalidades Requeridas
 
 1. Pantalla de Listado de Países
-   ● Implementar una barra de búsqueda para filtrar países por nombre
-   ● Incluir un filtro por continente (mediante un selector/dropdown)
-   ● Incluir un filtro por moneda (currency)
-   ● Cada ítem de la lista debe mostrar:
 
-   - Nombre del país
-   - Código del país
-   - Continente
-   - Una imagen o icono representativo (opcional)
+- Implementar una barra de búsqueda para filtrar países por nombre
+- Incluir un filtro por continente (mediante un selector/dropdown)
+- Incluir un filtro por moneda (currency)
+- Cada ítem de la lista debe mostrar:
 
-2. Pantalla de Detalle de País
-   Al hacer tap en un país, la app debe navegar a una pantalla de detalle que tenga:
+  - Nombre del país
+  - Código del país
+  - Continente
+  - Una imagen o icono representativo (opcional)
 
-   2.1 Información básica:
+  2.Pantalla de Detalle de País
+  Al hacer tap en un país, la app debe navegar a una pantalla de detalle que tenga:
 
-   - Código del país
-   - Nombre
-   - Moneda (currency)
-   - Continente
-   - Idiomas
-   - Capital
+  2.1 Información básica:
 
-     2.2 Reproducción de video en formato HLS.
+  - Código del país
+  - Nombre
+  - Moneda (currency)
+  - Continente
+  - Idiomas
+  - Capital
 
-   - Junto a la información básica, implementar un componente adicional que contenga un reproductor de video. El video a reproducir puede ser de cualquier tema, puedes revisar los endpoints usados en las demos de la librería hls.js: [github.com/video-dev/hls.js/tree/master/demo](https://github.com/video-dev/hls.js/tree/master/demo) .
-   - El reproductor debe ser capaz de reproducir contenido en formato HLS
-   - Incluir controles básicos (play/pause, progreso)
+    2.2 Reproducción de video en formato HLS.
+
+  - Junto a la información básica, implementar un componente adicional que contenga un reproductor de video. El video a reproducir puede ser de cualquier tema, puedes revisar los endpoints usados en las demos de la librería hls.js: [github.com/video-dev/hls.js/tree/master/demo](https://github.com/video-dev/hls.js/tree/master/demo) .
+  - El reproductor debe ser capaz de reproducir contenido en formato HLS
+  - Incluir controles básicos (play/pause, progreso)
 
 ## 📂 Estructura de Archivos
 
