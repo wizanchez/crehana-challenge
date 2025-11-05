@@ -36,10 +36,10 @@ Requerimientos solicitados por Catalina Angel de Creahana
   - Continente
   - Una imagen o icono representativo (opcional)
 
-  2.Pantalla de Detalle de País
-  Al hacer tap en un país, la app debe navegar a una pantalla de detalle que tenga:
+    2.Pantalla de Detalle de País
+    Al hacer tap en un país, la app debe navegar a una pantalla de detalle que tenga:
 
-  2.1 Información básica:
+    2.1 Información básica:
 
   - Código del país
   - Nombre
@@ -579,7 +579,7 @@ A continuación vamos a ver algunas imagenes de la app para el Reto
 
 ### Installación
 
-- Clonar el proyecto [https://github.com/wizanchez/crehana-test.git](https://github.com/wizanchez/crehana-test.git)
+- Clonar el proyecto [https://github.com/wizanchez/crehana-challenge](https://github.com/wizanchez/crehana-challenge)
 - Ejeutar en la carpeta del proyecto descargado `npm install`
 - Cuando se finalize de ejecutar `npm run android --reset-cache`
 
