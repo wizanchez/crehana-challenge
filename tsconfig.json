@@ -1,5 +1,26 @@
 {
   "extends": "@react-native/typescript-config",
-  "include": ["**/*.ts", "**/*.tsx"],
-  "exclude": ["**/node_modules", "**/Pods"]
+  "include": ["**/*.ts", "**/*.tsx", "nativewind-env.d.ts"],
+  "exclude": ["**/node_modules", "**/Pods"],
+  "compilerOptions": {
+    // "types": ["nativewind/types"],
+    "jsx": "react-native",
+    "esModuleInterop": true,
+    "lib": ["es2021", "ES2020", "DOM", "DOM.Iterable", "es2024"],
+    "typeRoots": ["./src/types", "./node_modules/@types"],
+    "strict": true,
+    "baseUrl": "./src",
+    "paths": {
+      "*": ["src/*"],
+      "@wizUtils": ["utils/index"],
+      "@wizHooks": ["hooks/index"],
+      "@wizHooks/*": ["hooks/*"],
+      "@wizScreens/*": ["screens/*"],
+      "@wizLib": ["components/index"],
+      "@wizLib/*": ["components/*"],
+      "@wizInterfaces": ["interfaces/index"],
+      "@wizCore": ["core/index"],
+      "@wizCore/*": ["core/*"]
+    }
+  }
 }

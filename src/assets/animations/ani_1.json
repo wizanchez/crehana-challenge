@@ -1,0 +1,161 @@
+[{
+  "version": "1.0",
+  "image": {
+    "name": "../tmp/18699911799915499913414467/ZnV0Ym9sd2luV2hpdGU=.png",
+    "permissions": 644,
+    "format": "PNG",
+    "formatDescription": "Portable Network Graphics",
+    "mimeType": "image/png",
+    "class": "DirectClass",
+    "geometry": {
+      "width": 252,
+      "height": 96,
+      "x": 0,
+      "y": 0
+    },
+    "resolution": {
+      "x": 118.11,
+      "y": 118.11
+    },
+    "printSize": {
+      "x": 2.1336,
+      "y": 0.812802
+    },
+    "units": "PixelsPerCentimeter",
+    "type": "TrueColorAlpha",
+    "endianness": "Undefined",
+    "colorspace": "sRGB",
+    "depth": 8,
+    "baseDepth": 8,
+    "channelDepth": {
+      "alpha": 8,
+      "red": 8,
+      "green": 8,
+      "blue": 8
+    },
+    "pixels": 24192,
+    "imageStatistics": {
+      "all": {
+        "min": 0,
+        "max": 255,
+        "mean": 95.445,
+        "standardDeviation": 120.488,
+        "kurtosis": -1.71061,
+        "skewness": 0.506883,
+        "entropy": 0.243531
+      }
+    },
+    "channelStatistics": {
+      "alpha": {
+        "min": 255,
+        "max": 0,
+        "mean": 167.057,
+        "standardDeviation": 115.544,
+        "kurtosis": -1.4952,
+        "skewness": 0.649499,
+        "entropy": 0.305463
+      },
+      "red": {
+        "min": 0,
+        "max": 255,
+        "mean": 104.135,
+        "standardDeviation": 124.141,
+        "kurtosis": -1.86876,
+        "skewness": 0.355713,
+        "entropy": 0.288067
+      },
+      "green": {
+        "min": 0,
+        "max": 255,
+        "mean": 101.056,
+        "standardDeviation": 121.362,
+        "kurtosis": -1.80364,
+        "skewness": 0.393877,
+        "entropy": 0.229429
+      },
+      "blue": {
+        "min": 0,
+        "max": 255,
+        "mean": 88.6457,
+        "standardDeviation": 120.905,
+        "kurtosis": -1.58272,
+        "skewness": 0.640185,
+        "entropy": 0.151165
+      }
+    },
+    "alpha": "#00000000",
+    "renderingIntent": "Perceptual",
+    "gamma": 0.454545,
+    "chromaticity": {
+      "redPrimary": {
+        "x": 0.64,
+        "y": 0.33
+      },
+      "greenPrimary": {
+        "x": 0.3,
+        "y": 0.6
+      },
+      "bluePrimary": {
+        "x": 0.15,
+        "y": 0.06
+      },
+      "whitePrimary": {
+        "x": 0.3127,
+        "y": 0.329
+      }
+    },
+    "backgroundColor": "#FFFFFFFF",
+    "borderColor": "#DFDFDFFF",
+    "matteColor": "#BDBDBDFF",
+    "transparentColor": "#00000000",
+    "interlace": "None",
+    "intensity": "Undefined",
+    "compose": "Over",
+    "pageGeometry": {
+      "width": 252,
+      "height": 96,
+      "x": 0,
+      "y": 0
+    },
+    "dispose": "Undefined",
+    "iterations": 0,
+    "compression": "Zip",
+    "orientation": "Undefined",
+    "properties": {
+      "Creation Time": "5/31/15",
+      "date:create": "2024-04-03T22:26:37+00:00",
+      "date:modify": "2024-04-03T22:26:37+00:00",
+      "date:timestamp": "2024-04-03T22:26:37+00:00",
+      "dc:format": "image/png",
+      "png:IHDR.bit-depth-orig": "8",
+      "png:IHDR.bit_depth": "8",
+      "png:IHDR.color-type-orig": "6",
+      "png:IHDR.color_type": "6 (RGBA)",
+      "png:IHDR.interlace_method": "0 (Not interlaced)",
+      "png:IHDR.width,height": "252, 96",
+      "png:pHYs": "x_res=11811, y_res=11811, units=1",
+      "png:text": "2 tEXt/zTXt/iTXt chunks were found",
+      "signature": "c26bd309a5938d7a0e88b6b48e43b8bdaed2c35122038e0613e26f6cbc540d9b",
+      "Software": "Adobe Fireworks CS6",
+      "xmp:CreateDate": "2015-05-31T15:18:41Z",
+      "xmp:CreatorTool": "Adobe Fireworks CS6 (Macintosh)",
+      "xmp:ModifyDate": "2015-05-31T15:22:31Z"
+    },
+    "profiles": {
+      "xmp": {
+        "length": 12804
+      }
+    },
+    "artifacts": {
+      "filename": "../tmp/18699911799915499913414467/ZnV0Ym9sd2luV2hpdGU=.png"
+    },
+    "tainted": false,
+    "filesize": "68502B",
+    "numberPixels": "24192",
+    "pixelsPerSecond": "12.7963MB",
+    "userTime": "0.000u",
+    "elapsedTime": "0:01.001",
+    "version": "ImageMagick 6.9.12-93 Q16 x86_64 17898 https://legacy.imagemagick.org"
+  }
+}
+]
